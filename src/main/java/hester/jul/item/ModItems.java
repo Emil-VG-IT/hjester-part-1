@@ -1,0 +1,44 @@
+package hester.jul.item;
+
+import net.fabricmc.fabric.api.itemgroup.v1.FabricItemGroup;
+import net.fabricmc.fabric.api.itemgroup.v1.ItemGroupEvents;
+import net.fabricmc.fabric.api.registry.CompostingChanceRegistry;
+import net.fabricmc.fabric.api.registry.FuelRegistry;
+import net.minecraft.core.Registry;
+import net.minecraft.core.registries.BuiltInRegistries;
+import net.minecraft.network.chat.Component;
+import net.minecraft.resources.ResourceKey;
+import net.minecraft.resources.ResourceLocation;
+import net.minecraft.world.effect.MobEffectInstance;
+import net.minecraft.world.effect.MobEffects;
+import net.minecraft.world.food.FoodProperties;
+import net.minecraft.world.item.ArmorItem;
+import net.minecraft.world.item.CreativeModeTab;
+import net.minecraft.world.item.CreativeModeTabs;
+import net.minecraft.world.item.Item;
+import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.item.SwordItem;
+import hester.jul.Hjester;
+
+public class ModItems {
+    public static final Item SANTANIUM_ORE = register(
+        new Item(new Item.Properties()),
+        "santanium_ore"
+    );
+
+    public static Item register(Item item, String id) {
+        // Create the identifier for the item.
+        ResourceLocation itemID = ResourceLocation.fromNamespaceAndPath(Hjester.MOD_ID, id);
+
+        // Register the item.
+        Item registeredItem = Registry.register(BuiltInRegistries.ITEM, itemID, item);
+
+        // Return the registered item!
+        return registeredItem;
+    }
+
+    public static void initialize() {
+        ItemGroupEvents.modifyEntriesEvent(CreativeModeTabs.INGREDIENTS)
+            .register((itemGroup) -> itemGroup.accept(ModItems.SANTANIUM_ORE));
+    }
+}
