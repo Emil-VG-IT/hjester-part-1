@@ -5,6 +5,7 @@ import net.fabricmc.api.ModInitializer;
 import net.minecraft.resources.ResourceLocation;
 
 import hester.jul.item.ModItems;
+import hester.jul.block.ModBlocks;
 
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
@@ -32,6 +33,7 @@ public class Hjester implements ModInitializer {
         LOGGER.info("santanium ore???");
 
         ModItems.initialize();
+        ModBlocks.initialize();
     }
 
     public static ResourceLocation id(String path) {

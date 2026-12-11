@@ -21,10 +21,6 @@ import net.minecraft.world.item.SwordItem;
 import hester.jul.Hjester;
 
 public class ModItems {
-    public static final Item SANTANIUM_ORE = register(
-        new Item(new Item.Properties()),
-        "santanium_ore"
-    );
 
     public static final Item RAW_SANTANIUM = register(
         new Item(new Item.Properties()),
@@ -35,7 +31,6 @@ public class ModItems {
         "santanium_ingot"
     );
     
-
 
     public static Item register(Item item, String id) {
         // Create the identifier for the item.
@@ -51,7 +46,6 @@ public class ModItems {
     public static void initialize() {
         ItemGroupEvents.modifyEntriesEvent(CreativeModeTabs.INGREDIENTS)
             .register((itemGroup) -> {
-                itemGroup.accept(ModItems.SANTANIUM_ORE);
                 itemGroup.accept(ModItems.RAW_SANTANIUM);
                 itemGroup.accept(ModItems.SANTANIUM_INGOT);
             });
