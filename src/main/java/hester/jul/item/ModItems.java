@@ -70,5 +70,9 @@ public class ModItems {
                 itemGroup.accept(ModItems.SANTANIUM_HELMET);
                 itemGroup.accept(ModItems.SANTANIUM_SWORD);
             });
+        ItemGroupEvents.modifyEntriesEvent(CreativeModeTabs.TOOLS_AND_UTILITIES)
+            .register((itemGroup) -> {
+            itemGroup.accept(ModItems.SANTANIUM_PICKAXE);
+            });
     }
 }
