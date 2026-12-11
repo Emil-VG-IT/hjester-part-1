@@ -30,6 +30,11 @@ public class ModItems {
         new Item(new Item.Properties()),
         "raw_santanium"
     );
+    public static final Item SANTANIUM_INGOT = register(
+        new Item(new Item.Properties()),
+        "santanium_ingot"
+    );
+    
 
 
     public static Item register(Item item, String id) {
@@ -48,6 +53,7 @@ public class ModItems {
             .register((itemGroup) -> {
                 itemGroup.accept(ModItems.SANTANIUM_ORE);
                 itemGroup.accept(ModItems.RAW_SANTANIUM);
+                itemGroup.accept(ModItems.SANTANIUM_INGOT);
             });
     }
 }
