@@ -45,6 +45,9 @@ public class ModItems {
 
     public static void initialize() {
         ItemGroupEvents.modifyEntriesEvent(CreativeModeTabs.INGREDIENTS)
-            .register((itemGroup) -> itemGroup.accept(ModItems.SANTANIUM_ORE));
+            .register((itemGroup) -> {
+                itemGroup.accept(ModItems.SANTANIUM_ORE);
+                itemGroup.accept(ModItems.RAW_SANTANIUM);
+            });
     }
 }
