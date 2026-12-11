@@ -19,8 +19,15 @@ import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.SwordItem;
 import hester.jul.Hjester;
+import hester.jul.item.tool.SantaniumMaterial;
 
 public class ModItems {
+
+    public static final Item SANTANIUM_SWORD = register(
+        new SwordItem(SantaniumMaterial.INSTANCE, new Item.Properties()), 
+        "santanium_sword");
+        @
+
 
     public static final Item RAW_SANTANIUM = register(
         new Item(new Item.Properties()),
@@ -57,6 +64,7 @@ public class ModItems {
         ItemGroupEvents.modifyEntriesEvent(CreativeModeTabs.COMBAT)
             .register((itemGroup) -> {
                 itemGroup.accept(ModItems.SANTANIUM_HELMET);
+                itemGroup.accept(ModItems.SANTANIUM_SWORD);
             });
     }
 }
