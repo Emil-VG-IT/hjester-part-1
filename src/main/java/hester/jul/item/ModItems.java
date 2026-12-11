@@ -26,11 +26,16 @@ public class ModItems {
         new Item(new Item.Properties()),
         "raw_santanium"
     );
+
     public static final Item SANTANIUM_INGOT = register(
         new Item(new Item.Properties()),
         "santanium_ingot"
     );
-    
+
+     public static final Item SANTANIUM_HELMET = register(
+        new Item(new Item.Properties()),
+        "santanium_helmet"
+    );
 
     public static Item register(Item item, String id) {
         // Create the identifier for the item.
@@ -48,6 +53,10 @@ public class ModItems {
             .register((itemGroup) -> {
                 itemGroup.accept(ModItems.RAW_SANTANIUM);
                 itemGroup.accept(ModItems.SANTANIUM_INGOT);
+            });
+        ItemGroupEvents.modifyEntriesEvent(CreativeModeTabs.COMBAT)
+            .register((itemGroup) -> {
+                itemGroup.accept(ModItems.SANTANIUM_HELMET);
             });
     }
 }
