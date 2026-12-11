@@ -26,6 +26,12 @@ public class ModItems {
         "santanium_ore"
     );
 
+    public static final Item RAW_SANTANIUM = register(
+        new Item(new Item.Properties()),
+        "raw_santanium"
+    );
+
+
     public static Item register(Item item, String id) {
         // Create the identifier for the item.
         ResourceLocation itemID = ResourceLocation.fromNamespaceAndPath(Hjester.MOD_ID, id);
