@@ -2,10 +2,7 @@
   "block.hjester.santanium_ore": "Santanium Ore",
   "item.hjester.raw_santanium": "Raw Santanium",
   "item.hjester.santanium_ingot": "Santanium Ingot",
-<<<<<<< HEAD
   "item.hjester.santanium_helmet": "Santanium Helmet",
   "item.hjester.santanium_sword": "Santanium Sword"
-=======
-  "item.hjester.santanium_helmet": "Santanium Helmet"
->>>>>>> b2221f8c879d753f3904af2f53b92bd48e5af2de
+
 }
