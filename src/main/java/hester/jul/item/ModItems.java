@@ -26,8 +26,7 @@ public class ModItems {
 
     public static final Item SANTANIUM_SWORD = register(
         new SwordItem(SantaniumMaterial.INSTANCE, new Item.Properties()), 
-        "santanium_sword"); 
-
+        "santanium_sword");
 
     public static final Item RAW_SANTANIUM = register(
         new Item(new Item.Properties()),
