@@ -17,6 +17,7 @@ import net.minecraft.world.item.CreativeModeTab;
 import net.minecraft.world.item.CreativeModeTabs;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.item.PickaxeItem;
 import net.minecraft.world.item.SwordItem;
 import hester.jul.Hjester;
 import hester.jul.item.tool.SantaniumMaterial;
@@ -25,8 +26,7 @@ public class ModItems {
 
     public static final Item SANTANIUM_SWORD = register(
         new SwordItem(SantaniumMaterial.INSTANCE, new Item.Properties()), 
-        "santanium_sword");
-        @
+        "santanium_sword"); 
 
 
     public static final Item RAW_SANTANIUM = register(
@@ -43,6 +43,11 @@ public class ModItems {
         new Item(new Item.Properties()),
         "santanium_helmet"
     );
+    public static final Item SANTANIUM_PICKAXE = register(
+        new PickaxeItem(SantaniumMaterial.INSTANCE, new Item.Properties()), 
+        "santanium_pickaxe");
+
+
 
     public static Item register(Item item, String id) {
         // Create the identifier for the item.
