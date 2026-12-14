@@ -8,6 +8,7 @@ import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.CreativeModeTabs;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.level.block.Block;
+import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.RotatedPillarBlock;
 import net.minecraft.world.level.block.SoundType;
 import net.minecraft.world.level.block.state.BlockBehaviour;
@@ -17,7 +18,7 @@ import hester.jul.Hjester;
 public class ModBlocks {
 
     public static final Block SANTANIUM_ORE = register(
-        new Block(BlockBehaviour.Properties.of().sound(SoundType.STONE)),
+        new Block(BlockBehaviour.Properties.ofFullCopy(Blocks.DIAMOND_ORE)),
         "santanium_ore",
         true
     );
