@@ -6,6 +6,7 @@ import net.minecraft.resources.ResourceLocation;
 
 import hester.jul.item.ModItems;
 import hester.jul.block.ModBlocks;
+import hester.jul.item.armor.SantaniumArmorMaterial;
 
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;

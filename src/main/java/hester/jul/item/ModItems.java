@@ -22,9 +22,12 @@ import net.minecraft.world.item.PickaxeItem;
 import net.minecraft.world.item.SwordItem;
 import net.minecraft.world.item.AxeItem;
 import hester.jul.Hjester;
+import hester.jul.item.armor.SantaniumArmorMaterial;
 import hester.jul.item.tool.SantaniumMaterial;
 
 public class ModItems {
+
+    public static final Item SANTANIUM_HELMET = register(new ArmorItem(SantaniumArmorMaterial.SANTANIUM, ArmorItem.Type.HELMET, new Item.Properties().durability(ArmorItem.Type.HELMET.getDurability(SantaniumArmorMaterial.SANTANIUM_DURABILITY_MULTIPLIER))), "santanium_helmet");
 
     public static final Item SANTANIUM_SWORD = register(
         new SwordItem(SantaniumMaterial.INSTANCE, new Item.Properties()), 
@@ -44,10 +47,6 @@ public class ModItems {
         "santanium_ingot"
     );
 
-     public static final Item SANTANIUM_HELMET = register(
-        new Item(new Item.Properties()),
-        "santanium_helmet"
-    );
     public static final Item SANTANIUM_PICKAXE = register(
         new PickaxeItem(SantaniumMaterial.INSTANCE, new Item.Properties()), 
         "santanium_pickaxe");
