@@ -44,7 +44,7 @@ public class ModItems {
         new HoeItem(SantaniumMaterial.INSTANCE, new Item.Properties()),
         "santanium_hoe");
 
-    public static final Item SANTANIUM_HOE = register(
+    public static final Item santanium_SHOVEL = register(
         new ShovelItem(SantaniumMaterial.INSTANCE, new Item.Properties()),
         "santanium_shovel");
     
@@ -91,7 +91,7 @@ public class ModItems {
             .register((itemGroup) -> {
             itemGroup.accept(ModItems.SANTANIUM_PICKAXE);
             itemGroup.accept(ModItems.SANTANIUM_HOE);
-            itemGroup.accept(ModItems.SANTANIUM_HOE);
+            itemGroup.accept(ModItems.santanium_SHOVEL);
             });
     }
 }
