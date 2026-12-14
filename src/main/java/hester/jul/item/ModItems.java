@@ -13,12 +13,14 @@ import net.minecraft.world.effect.MobEffectInstance;
 import net.minecraft.world.effect.MobEffects;
 import net.minecraft.world.food.FoodProperties;
 import net.minecraft.world.item.ArmorItem;
+import net.minecraft.world.item.AxeItem;
 import net.minecraft.world.item.CreativeModeTab;
 import net.minecraft.world.item.CreativeModeTabs;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.PickaxeItem;
 import net.minecraft.world.item.SwordItem;
+import net.minecraft.world.item.AxeItem;
 import hester.jul.Hjester;
 import hester.jul.item.tool.SantaniumMaterial;
 
@@ -27,7 +29,11 @@ public class ModItems {
     public static final Item SANTANIUM_SWORD = register(
         new SwordItem(SantaniumMaterial.INSTANCE, new Item.Properties()), 
         "santanium_sword");
-
+    
+    public static final Item SANTANIUM_AXE = register(
+        new AxeItem(SantaniumMaterial.INSTANCE, new Item.Properties()),
+        "santanium_axe");
+    
     public static final Item RAW_SANTANIUM = register(
         new Item(new Item.Properties()),
         "raw_santanium"
@@ -69,6 +75,7 @@ public class ModItems {
             .register((itemGroup) -> {
                 itemGroup.accept(ModItems.SANTANIUM_HELMET);
                 itemGroup.accept(ModItems.SANTANIUM_SWORD);
+                itemGroup.accept(ModItems.SANTANIUM_AXE);
             });
         ItemGroupEvents.modifyEntriesEvent(CreativeModeTabs.TOOLS_AND_UTILITIES)
             .register((itemGroup) -> {
