@@ -6,8 +6,12 @@
     " / "
   ],
   "key": {
-    "#": "hjester:santanium_ingot",
-    "/": "minecraft:stick"
+    "#": {
+      "item": "hjester:santanium_ingot"
+    },
+    "/": {
+      "item": "minecraft:stick"
+    }
   },
   "result": {
     "id": "hjester:santanium_pickaxe"
