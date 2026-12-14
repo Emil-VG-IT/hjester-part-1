@@ -20,6 +20,7 @@ import net.minecraft.world.item.HoeItem;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.PickaxeItem;
+import net.minecraft.world.item.ShovelItem;
 import net.minecraft.world.item.SwordItem;
 import net.minecraft.world.item.HoeItem;
 import net.minecraft.world.item.AxeItem;
@@ -42,6 +43,10 @@ public class ModItems {
     public static final Item SANTANIUM_HOE = register(
         new HoeItem(SantaniumMaterial.INSTANCE, new Item.Properties()),
         "santanium_hoe");
+
+    public static final Item SANTANIUM_HOE = register(
+        new ShovelItem(SantaniumMaterial.INSTANCE, new Item.Properties()),
+        "santanium_shovel");
     
     public static final Item RAW_SANTANIUM = register(
         new Item(new Item.Properties()),
@@ -85,6 +90,7 @@ public class ModItems {
         ItemGroupEvents.modifyEntriesEvent(CreativeModeTabs.TOOLS_AND_UTILITIES)
             .register((itemGroup) -> {
             itemGroup.accept(ModItems.SANTANIUM_PICKAXE);
+            itemGroup.accept(ModItems.SANTANIUM_HOE);
             itemGroup.accept(ModItems.SANTANIUM_HOE);
             });
     }
