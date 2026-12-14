@@ -8,39 +8,57 @@ import net.minecraft.world.item.Tier;
 import net.minecraft.world.item.crafting.Ingredient;
 import net.minecraft.world.level.block.Block;
 
-public class SantaniumMaterial implements Tier{
+// :::1
+public class SantaniumMaterial implements Tier {
+	// Your IDE should override the interface's methods for you, or at least shout at you to do so.
+	// :::1
+	// :::8
+	public static final SantaniumMaterial INSTANCE = new SantaniumMaterial();
+	// :::8
 
-    public static final SantaniumMaterial INSTANCE = new SantaniumMaterial();
-
-    @Override
-    public int getUses() {
-        return 800;
-    }
-
-    @Override
-    public float getSpeed(){
-        return 7.0F;
-    }
-
-
-    @Override
-    public float getAttackDamageBonus() {
-        return 1.5F;
-    }
-
+	// :::2
 	@Override
-	public TagKey<Block> getIncorrectBlocksForDrops() {
-		return BlockTags.INCORRECT_FOR_DIAMOND_TOOL;
+	public int getUses() {
+		return 455;
 	}
 
+	// :::2
+	// :::3
+	@Override
+	public float getSpeed() {
+		return 5.0F;
+	}
 
-    @Override
-    public int getEnchantmentValue() {
-	return 22;
-    }
+	// :::3
+	// :::4
+	@Override
+	public float getAttackDamageBonus() {
+		return 1.5F;
+	}
 
-    @Override
-    public Ingredient getRepairIngredient() {
-	return Ingredient.of(ModItems.SANTANIUM_INGOT);
-    }
+	// :::4
+	// :::5
+	@Override
+	public TagKey<Block> getIncorrectBlocksForDrops() {
+		return BlockTags.INCORRECT_FOR_IRON_TOOL;
+	}
+
+	// :::5
+	// :::6
+	@Override
+	public int getEnchantmentValue() {
+		return 22;
+	}
+
+	// :::6
+	// :::7
+	@Override
+	public Ingredient getRepairIngredient() {
+		return Ingredient.of(ModItems.SANTANIUM_INGOT);
+	}
+
+	// :::7
+
+	// :::1
 }
+// :::1
