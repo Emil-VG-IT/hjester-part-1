@@ -28,17 +28,23 @@ import hester.jul.Hjester;
 import hester.jul.item.armor.SantaniumArmorMaterial;
 import hester.jul.item.tool.SantaniumMaterial;
 
+
 public class ModItems {
 
     public static final Item SANTANIUM_HELMET = register(
-        new ArmorItem(SantaniumArmorMaterial.SANTANIUM, 
-            ArmorItem.Type.HELMET, 
-            new Item.Properties().durability(ArmorItem.Type.HELMET.getDurability(
-                SantaniumArmorMaterial.SANTANIUM_DURABILITY_MULTIPLIER))), "santanium_helmet"
-            );
+        new ArmorItem(SantaniumArmorMaterial.SANTANIUM,ArmorItem.Type.HELMET,new Item.Properties()
+        .durability(ArmorItem.Type.HELMET.getDurability(SantaniumArmorMaterial.SANTANIUM_DURABILITY_MULTIPLIER))),
+        "santanium_helmet");
+    
+    public  static final Item SANTANIUM_CHESTPLATE = register(
+        new ArmorItem(SantaniumArmorMaterial.SANTANIUM, ArmorItem.Type.CHESTPLATE, new Item.Properties()
+        .durability(ArmorItem.Type.CHESTPLATE.getDurability(SantaniumArmorMaterial.SANTANIUM_DURABILITY_MULTIPLIER))),
+        "santanium_chestplate");
+    
+    
 
     public static final Item SANTANIUM_SWORD = register(
-        new SwordItem(SantaniumMaterial.INSTANCE, new Item.Properties()), 
+         new SwordItem(SantaniumMaterial.INSTANCE, new Item.Properties()), 
         "santanium_sword");
     
     public static final Item SANTANIUM_AXE = register(
@@ -49,7 +55,11 @@ public class ModItems {
         new HoeItem(SantaniumMaterial.INSTANCE, new Item.Properties()),
         "santanium_hoe");
 
-    public static final Item santanium_SHOVEL = register(
+    public static final Item SANTANIUM_PICKAXE = register(
+        new PickaxeItem(SantaniumMaterial.INSTANCE, new Item.Properties()), 
+        "santanium_pickaxe");
+
+    public static final Item SANTANIUM_SHOVEL = register(
         new ShovelItem(SantaniumMaterial.INSTANCE, new Item.Properties()),
         "santanium_shovel");
     
@@ -63,9 +73,7 @@ public class ModItems {
         "santanium_ingot"
     );
 
-    public static final Item SANTANIUM_PICKAXE = register(
-        new PickaxeItem(SantaniumMaterial.INSTANCE, new Item.Properties()), 
-        "santanium_pickaxe");
+
 
 
 
@@ -89,14 +97,16 @@ public class ModItems {
         ItemGroupEvents.modifyEntriesEvent(CreativeModeTabs.COMBAT)
             .register((itemGroup) -> {
                 itemGroup.accept(ModItems.SANTANIUM_HELMET);
+                itemGroup.accept(ModItems.SANTANIUM_CHESTPLATE);
                 itemGroup.accept(ModItems.SANTANIUM_SWORD);
                 itemGroup.accept(ModItems.SANTANIUM_AXE);
             });
         ItemGroupEvents.modifyEntriesEvent(CreativeModeTabs.TOOLS_AND_UTILITIES)
             .register((itemGroup) -> {
+            itemGroup.accept(ModItems.SANTANIUM_SHOVEL);
             itemGroup.accept(ModItems.SANTANIUM_PICKAXE);
+            itemGroup.accept(ModItems.SANTANIUM_AXE);
             itemGroup.accept(ModItems.SANTANIUM_HOE);
-            itemGroup.accept(ModItems.santanium_SHOVEL);
             });
     }
 }
