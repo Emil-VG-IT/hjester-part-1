@@ -41,25 +41,17 @@ public class ModItems {
         .durability(ArmorItem.Type.CHESTPLATE.getDurability(SantaniumArmorMaterial.SANTANIUM_DURABILITY_MULTIPLIER))),
         "santanium_chestplate");
 
-<<<<<<< Updated upstream
-=======
     public  static final Item SANTANIUM_LEGGINGS = register(
         new ArmorItem(SantaniumArmorMaterial.SANTANIUM, ArmorItem.Type.LEGGINGS, new Item.Properties()
         .durability(ArmorItem.Type.LEGGINGS.getDurability(SantaniumArmorMaterial.SANTANIUM_DURABILITY_MULTIPLIER))),
         "santanium_leggings");
-    
->>>>>>> Stashed changes
-    
-
-
-
 
     public static final Item SANTANIUM_BOOTS = register(
         new ArmorItem(SantaniumArmorMaterial.SANTANIUM, ArmorItem.Type.BOOTS, new Item.Properties()
         .durability(ArmorItem.Type.BOOTS.getDurability(SantaniumArmorMaterial.SANTANIUM_DURABILITY_MULTIPLIER))),
         "santanium_boots");
 
-     public static final Item SANTANIUM_SWORD = register(
+    public static final Item SANTANIUM_SWORD = register(
         new SwordItem(SantaniumMaterial.INSTANCE, new Item.Properties()),
         "santanium_sword");
     
@@ -114,15 +106,9 @@ public class ModItems {
             .register((itemGroup) -> {
                 itemGroup.accept(ModItems.SANTANIUM_HELMET);
                 itemGroup.accept(ModItems.SANTANIUM_CHESTPLATE);
-<<<<<<< Updated upstream
-
-                itemGroup.accept(ModItems.SANTANIUM_BOOTS);
-=======
                 itemGroup.accept(ModItems.SANTANIUM_LEGGINGS);
->>>>>>> Stashed changes
-                itemGroup.accept(ModItems.SANTANIUM_SWORD);
-                itemGroup.accept(ModItems.SANTANIUM_AXE);
-            });
+                itemGroup.accept(ModItems.SANTANIUM_BOOTS);
+                });
         ItemGroupEvents.modifyEntriesEvent(CreativeModeTabs.TOOLS_AND_UTILITIES)
             .register((itemGroup) -> {
             itemGroup.accept(ModItems.SANTANIUM_SHOVEL);
@@ -130,5 +116,5 @@ public class ModItems {
             itemGroup.accept(ModItems.SANTANIUM_AXE);
             itemGroup.accept(ModItems.SANTANIUM_HOE);
             });
-    }
+    };
 }
