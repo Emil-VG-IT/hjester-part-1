@@ -40,11 +40,19 @@ public class ModItems {
         new ArmorItem(SantaniumArmorMaterial.SANTANIUM, ArmorItem.Type.CHESTPLATE, new Item.Properties()
         .durability(ArmorItem.Type.CHESTPLATE.getDurability(SantaniumArmorMaterial.SANTANIUM_DURABILITY_MULTIPLIER))),
         "santanium_chestplate");
-    
+
     
 
-    public static final Item SANTANIUM_SWORD = register(
-         new SwordItem(SantaniumMaterial.INSTANCE, new Item.Properties()), 
+
+
+
+    public static final Item SANTANIUM_BOOTS = register(
+        new ArmorItem(SantaniumArmorMaterial.SANTANIUM, ArmorItem.Type.BOOTS, new Item.Properties()
+        .durability(ArmorItem.Type.BOOTS.getDurability(SantaniumArmorMaterial.SANTANIUM_DURABILITY_MULTIPLIER))),
+        "santanium_boots");
+
+     public static final Item SANTANIUM_SWORD = register(
+        new SwordItem(SantaniumMaterial.INSTANCE, new Item.Properties()),
         "santanium_sword");
     
     public static final Item SANTANIUM_AXE = register(
@@ -98,6 +106,8 @@ public class ModItems {
             .register((itemGroup) -> {
                 itemGroup.accept(ModItems.SANTANIUM_HELMET);
                 itemGroup.accept(ModItems.SANTANIUM_CHESTPLATE);
+
+                itemGroup.accept(ModItems.SANTANIUM_BOOTS);
                 itemGroup.accept(ModItems.SANTANIUM_SWORD);
                 itemGroup.accept(ModItems.SANTANIUM_AXE);
             });
