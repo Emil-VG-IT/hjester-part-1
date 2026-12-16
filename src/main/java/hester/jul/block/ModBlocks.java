@@ -45,6 +45,6 @@ public class ModBlocks {
 
     public static void initialize() {
         ItemGroupEvents.modifyEntriesEvent(CreativeModeTabs.NATURAL_BLOCKS).register((itemGroup) -> itemGroup.accept(ModBlocks.SANTANIUM_ORE.asItem()));
-        ItemGroupEvents.modifyEntriesEvent(CreativeModeTabs.HJESTER).register((itemGroup) -> itemGroup.accept(ModBlocks.SANTANIUM_BLOCK.asItem()));
+        ItemGroupEvents.modifyEntriesEvent(CreativeModeTabs.NATURAL_BLOCKS).register((itemGroup) -> itemGroup.accept(ModBlocks.SANTANIUM_BLOCK.asItem()));
     };
 }
