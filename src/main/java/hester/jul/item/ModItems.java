@@ -25,6 +25,7 @@ import net.minecraft.world.item.SwordItem;
 import net.minecraft.world.item.HoeItem;
 import net.minecraft.world.item.AxeItem;
 import hester.jul.Hjester;
+
 import hester.jul.item.armor.SantaniumArmorMaterial;
 import hester.jul.item.tool.SantaniumMaterial;
 
@@ -51,24 +52,48 @@ public class ModItems {
         .durability(ArmorItem.Type.BOOTS.getDurability(SantaniumArmorMaterial.SANTANIUM_DURABILITY_MULTIPLIER))),
         "santanium_boots");
 
+
+
     public static final Item SANTANIUM_SWORD = register(
-        new SwordItem(SantaniumMaterial.INSTANCE, new Item.Properties()),
-        "santanium_sword");
-    
+      new SwordItem(SantaniumMaterial.INSTANCE, new Item.Properties()
+      .attributes(SwordItem.createAttributes(SantaniumMaterial.INSTANCE,
+        8, // attack damage
+        -2.4f //attack speed   
+        ))),
+      "santanium_sword");
+
+      
     public static final Item SANTANIUM_AXE = register(
         new AxeItem(SantaniumMaterial.INSTANCE, new Item.Properties()),
+        new AxeItem(SantaniumMaterial.INSTANCE, new Item.Properties()
+    .attributes(AxeItem.createAttributes(SantaniumMaterial.INSTANCE,
+        8, // attack Damage
+        -3f // attack speed
+        ))),
         "santanium_axe");
 
     public static final Item SANTANIUM_HOE = register(
-        new HoeItem(SantaniumMaterial.INSTANCE, new Item.Properties()),
+        new HoeItem(SantaniumMaterial.INSTANCE, new Item.Properties()
+    .attributes(HoeItem.createAttributes(SantaniumMaterial.INSTANCE,
+        -1, // attack damage
+        0f // attack speed
+        ))),
         "santanium_hoe");
 
     public static final Item SANTANIUM_PICKAXE = register(
-        new PickaxeItem(SantaniumMaterial.INSTANCE, new Item.Properties()), 
+        new PickaxeItem(SantaniumMaterial.INSTANCE, new Item.Properties()
+    .attributes(PickaxeItem.createAttributes(SantaniumMaterial.INSTANCE, 
+        4, // attack damage
+        -2.8f // attack speed
+        ))), 
         "santanium_pickaxe");
 
     public static final Item SANTANIUM_SHOVEL = register(
-        new ShovelItem(SantaniumMaterial.INSTANCE, new Item.Properties()),
+        new ShovelItem(SantaniumMaterial.INSTANCE, new Item.Properties()
+        .attributes(ShovelItem.createAttributes(SantaniumMaterial.INSTANCE,
+        4, // attack damage
+        -3f // attack speed
+        ))),
         "santanium_shovel");
     
     public static final Item RAW_SANTANIUM = register(
@@ -108,6 +133,7 @@ public class ModItems {
                 itemGroup.accept(ModItems.SANTANIUM_CHESTPLATE);
                 itemGroup.accept(ModItems.SANTANIUM_LEGGINGS);
                 itemGroup.accept(ModItems.SANTANIUM_BOOTS);
+                itemGroup.accept(ModItems.SANTANIUM_SWORD);
                 });
         ItemGroupEvents.modifyEntriesEvent(CreativeModeTabs.TOOLS_AND_UTILITIES)
             .register((itemGroup) -> {
