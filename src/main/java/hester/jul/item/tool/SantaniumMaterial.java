@@ -32,7 +32,7 @@ public class SantaniumMaterial implements Tier {
 	// :::4
 	@Override
 	public float getAttackDamageBonus() {
-		return 1.5F;
+		return 1F;
 	}
 
 	// :::4
