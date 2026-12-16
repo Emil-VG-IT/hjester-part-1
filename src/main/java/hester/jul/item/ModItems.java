@@ -122,25 +122,26 @@ public class ModItems {
                 itemGroup.accept(ModItems.SANTANIUM_PICKAXE);
                 itemGroup.accept(ModItems.SANTANIUM_AXE);
                 itemGroup.accept(ModItems.SANTANIUM_HOE);
+                itemGroup.accept(ModItems.SANTANIUM_SWORD);
         });
-        ItemGroupEvents.modifyEntriesEvent(CreativeModeTabs.INGREDIENTS)
-            .register((itemGroup) -> {
-                itemGroup.accept(ModItems.RAW_SANTANIUM);
-                itemGroup.accept(ModItems.SANTANIUM_INGOT);
-            });
-        ItemGroupEvents.modifyEntriesEvent(CreativeModeTabs.COMBAT)
-            .register((itemGroup) -> {
-                itemGroup.accept(ModItems.SANTANIUM_HELMET);
-                itemGroup.accept(ModItems.SANTANIUM_CHESTPLATE);
-                itemGroup.accept(ModItems.SANTANIUM_LEGGINGS);
-                itemGroup.accept(ModItems.SANTANIUM_BOOTS);
-                });
-        ItemGroupEvents.modifyEntriesEvent(CreativeModeTabs.TOOLS_AND_UTILITIES)
-            .register((itemGroup) -> {
-            itemGroup.accept(ModItems.SANTANIUM_SHOVEL);
-            itemGroup.accept(ModItems.SANTANIUM_PICKAXE);
-            itemGroup.accept(ModItems.SANTANIUM_AXE);
-            itemGroup.accept(ModItems.SANTANIUM_HOE);
-            });
+///      ItemGroupEvents.modifyEntriesEvent(CreativeModeTabs.INGREDIENTS)
+ //           .register((itemGroup) -> {
+   //             itemGroup.accept(ModItems.RAW_SANTANIUM);
+   //             itemGroup.accept(ModItems.SANTANIUM_INGOT);
+  //          });
+   //     ItemGroupEvents.modifyEntriesEvent(CreativeModeTabs.COMBAT)
+  //          .register((itemGroup) -> {
+   //             itemGroup.accept(ModItems.SANTANIUM_HELMET);
+   //             itemGroup.accept(ModItems.SANTANIUM_CHESTPLATE);
+  //              itemGroup.accept(ModItems.SANTANIUM_LEGGINGS);
+   //             itemGroup.accept(ModItems.SANTANIUM_BOOTS);
+//                });
+  //      ItemGroupEvents.modifyEntriesEvent(CreativeModeTabs.TOOLS_AND_UTILITIES)
+   //         .register((itemGroup) -> {
+    //        itemGroup.accept(ModItems.SANTANIUM_SHOVEL);
+   //         itemGroup.accept(ModItems.SANTANIUM_PICKAXE);
+   //         itemGroup.accept(ModItems.SANTANIUM_AXE);
+   //         itemGroup.accept(ModItems.SANTANIUM_HOE);
+    //        });
     };
 }
