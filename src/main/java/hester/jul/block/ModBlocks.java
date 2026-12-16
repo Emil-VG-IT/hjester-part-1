@@ -14,6 +14,7 @@ import net.minecraft.world.level.block.SoundType;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 
 import hester.jul.Hjester;
+import hester.jul.item.ModItems;
 
 public class ModBlocks {
 
@@ -44,7 +45,7 @@ public class ModBlocks {
     }
 
     public static void initialize() {
-        ItemGroupEvents.modifyEntriesEvent(CreativeModeTabs.NATURAL_BLOCKS).register((itemGroup) -> itemGroup.accept(ModBlocks.SANTANIUM_ORE.asItem()));
-        ItemGroupEvents.modifyEntriesEvent(CreativeModeTabs.NATURAL_BLOCKS).register((itemGroup) -> itemGroup.accept(ModBlocks.SANTANIUM_BLOCK.asItem()));
+        ItemGroupEvents.modifyEntriesEvent(ModItems.CUSTOM_ITEM_GROUP_KEY).register((itemGroup) -> itemGroup.accept(ModBlocks.SANTANIUM_ORE.asItem()));
+        ItemGroupEvents.modifyEntriesEvent(ModItems.CUSTOM_ITEM_GROUP_KEY).register((itemGroup) -> itemGroup.accept(ModBlocks.SANTANIUM_BLOCK.asItem()));
     };
 }
