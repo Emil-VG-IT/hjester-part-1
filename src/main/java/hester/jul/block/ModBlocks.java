@@ -23,6 +23,12 @@ public class ModBlocks {
         true
     );
 
+    public static final Block SANTANIUM_BLOCK = register(
+        new Block(BlockBehaviour.Properties.ofFullCopy(Blocks.DIAMOND_BLOCK)),
+        "santanium_block",
+        true
+    );
+
     public static Block register(Block block, String name, boolean shouldRegisterItem) {
         // Register the block and its item.
         ResourceLocation id = ResourceLocation.fromNamespaceAndPath(Hjester.MOD_ID, name);
@@ -39,5 +45,6 @@ public class ModBlocks {
 
     public static void initialize() {
         ItemGroupEvents.modifyEntriesEvent(CreativeModeTabs.NATURAL_BLOCKS).register((itemGroup) -> itemGroup.accept(ModBlocks.SANTANIUM_ORE.asItem()));
+        ItemGroupEvents.modifyEntriesEvent(CreativeModeTabs.NATURAL_BLOCKS).register((itemGroup) -> itemGroup.accept(ModBlocks.SANTANIUM_BLOCK.asItem()));
     };
 }

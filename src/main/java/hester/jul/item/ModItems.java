@@ -73,16 +73,15 @@ public class ModItems {
     
     public static final Item RAW_SANTANIUM = register(
         new Item(new Item.Properties()),
-        "raw_santanium"
-    );
+        "raw_santanium");
 
     public static final Item SANTANIUM_INGOT = register(
         new Item(new Item.Properties()),
-        "santanium_ingot"
-    );
+        "santanium_ingot");
 
-
-
+    public static final Item SANTANIUM_BLOCK = register(
+        new Item(new Item.Properties()),
+        "santanium_block");
 
 
     public static Item register(Item item, String id) {
