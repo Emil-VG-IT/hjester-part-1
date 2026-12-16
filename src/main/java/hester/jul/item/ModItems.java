@@ -1,5 +1,6 @@
 package hester.jul.item;
 
+
 import net.fabricmc.fabric.api.itemgroup.v1.FabricItemGroup;
 import net.fabricmc.fabric.api.itemgroup.v1.ItemGroupEvents;
 import net.fabricmc.fabric.api.registry.CompostingChanceRegistry;
@@ -29,7 +30,15 @@ import hester.jul.item.armor.SantaniumArmorMaterial;
 import hester.jul.item.tool.SantaniumMaterial;
 
 
+
+
 public class ModItems {
+
+    public static final ResourceKey<CreativeModeTab> CUSTOM_ITEM_GROUP_KEY = ResourceKey.create(BuiltInRegistries.CREATIVE_MODE_TAB.key(), ResourceLocation.fromNamespaceAndPath(Hjester.MOD_ID, "item_group"));
+    public static final CreativeModeTab CUSTOM_ITEM_GROUP = FabricItemGroup.builder()
+		.icon(() -> new ItemStack(ModItems.SANTANIUM_HELMET))
+		.title(Component.translatable("itemGroup.example-mod"))
+		.build();
 
     public static final Item SANTANIUM_HELMET = register(
         new ArmorItem(SantaniumArmorMaterial.SANTANIUM,ArmorItem.Type.HELMET,new Item.Properties()
@@ -96,24 +105,42 @@ public class ModItems {
     }
 
     public static void initialize() {
-        ItemGroupEvents.modifyEntriesEvent(CreativeModeTabs.INGREDIENTS)
-            .register((itemGroup) -> {
+
+                // Register the group.
+        Registry.register(BuiltInRegistries.CREATIVE_MODE_TAB, CUSTOM_ITEM_GROUP_KEY, CUSTOM_ITEM_GROUP);
+
+        // Register items to the custom item group.
+        ItemGroupEvents.modifyEntriesEvent(CUSTOM_ITEM_GROUP_KEY).register(itemGroup -> {
                 itemGroup.accept(ModItems.RAW_SANTANIUM);
                 itemGroup.accept(ModItems.SANTANIUM_INGOT);
-            });
-        ItemGroupEvents.modifyEntriesEvent(CreativeModeTabs.COMBAT)
-            .register((itemGroup) -> {
                 itemGroup.accept(ModItems.SANTANIUM_HELMET);
                 itemGroup.accept(ModItems.SANTANIUM_CHESTPLATE);
                 itemGroup.accept(ModItems.SANTANIUM_LEGGINGS);
                 itemGroup.accept(ModItems.SANTANIUM_BOOTS);
-                });
-        ItemGroupEvents.modifyEntriesEvent(CreativeModeTabs.TOOLS_AND_UTILITIES)
-            .register((itemGroup) -> {
-            itemGroup.accept(ModItems.SANTANIUM_SHOVEL);
-            itemGroup.accept(ModItems.SANTANIUM_PICKAXE);
-            itemGroup.accept(ModItems.SANTANIUM_AXE);
-            itemGroup.accept(ModItems.SANTANIUM_HOE);
-            });
+                itemGroup.accept(ModItems.SANTANIUM_SHOVEL);
+                itemGroup.accept(ModItems.SANTANIUM_PICKAXE);
+                itemGroup.accept(ModItems.SANTANIUM_AXE);
+                itemGroup.accept(ModItems.SANTANIUM_HOE);
+                itemGroup.accept(ModItems.SANTANIUM_SWORD);
+        });
+///      ItemGroupEvents.modifyEntriesEvent(CreativeModeTabs.INGREDIENTS)
+ //           .register((itemGroup) -> {
+   //             itemGroup.accept(ModItems.RAW_SANTANIUM);
+   //             itemGroup.accept(ModItems.SANTANIUM_INGOT);
+  //          });
+   //     ItemGroupEvents.modifyEntriesEvent(CreativeModeTabs.COMBAT)
+  //          .register((itemGroup) -> {
+   //             itemGroup.accept(ModItems.SANTANIUM_HELMET);
+   //             itemGroup.accept(ModItems.SANTANIUM_CHESTPLATE);
+  //              itemGroup.accept(ModItems.SANTANIUM_LEGGINGS);
+   //             itemGroup.accept(ModItems.SANTANIUM_BOOTS);
+//                });
+  //      ItemGroupEvents.modifyEntriesEvent(CreativeModeTabs.TOOLS_AND_UTILITIES)
+   //         .register((itemGroup) -> {
+    //        itemGroup.accept(ModItems.SANTANIUM_SHOVEL);
+   //         itemGroup.accept(ModItems.SANTANIUM_PICKAXE);
+   //         itemGroup.accept(ModItems.SANTANIUM_AXE);
+   //         itemGroup.accept(ModItems.SANTANIUM_HOE);
+    //        });
     };
 }
