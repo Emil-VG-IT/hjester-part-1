@@ -1,0 +1,14 @@
+{
+  "structures": [
+    {
+      "structure": "hjester:triple_t",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 0,
+    "spacing": 32,
+    "separation": 8
+  }
+}
