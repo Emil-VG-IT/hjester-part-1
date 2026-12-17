@@ -16,7 +16,9 @@
 	"environment": "*",
 	"entrypoints": {
 		"main": [
-			"hester.jul.Hjester"
+			"hester.jul.Hjester",
+			"hester.jul.item.HjesterItems",
+			"hester.jul.block.HjesterBlocks"
 		],
 		"client": [
 			"hester.jul.client.HjesterClient"
