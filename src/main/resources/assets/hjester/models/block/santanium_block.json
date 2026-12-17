@@ -1,6 +1,6 @@
 {
   "parent": "block/cube_all",
   "textures": {
-    "all": "hjester:block/santanium_block"
+    "all": "hjester:block/santanium_block_side"
   }
 }
